@@ -2,8 +2,6 @@
 
 *A psychological thriller*
 
-by khanopyasir
-
 ## About this book
 
 Three years ago, FBI negotiator Maya Renner's younger sister Lena vanished on the same night Maya's career ended. The case went cold. Now the calls have started again.
