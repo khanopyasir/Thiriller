@@ -154,6 +154,42 @@ It was, she had to admit, the most sensible thing she had done all night. It wou
 
 *[Illustration: 2:14 a.m. — a number that does not exist.]*
 
+## Chapter 3 — The First Night
+
+The first call came at 2:14 in the morning, and Maya Renner did what she had been trained to do since she was twenty-three years old: she stayed calm, she took notes, and she did not let the other person see her fear.
+
+She was alone in the rented room above the closed dry cleaner's. The coffee on the desk was cold. The water stain on the ceiling was shaped like a bad decision. Outside, the city was doing its two-in-the-morning impression of a city that had never had a problem.
+
+The phone rang. She looked at the screen — no name, a number that did not exist — and she did the thing she had done in a hundred standoffs. She answered.
+
+"Renner Consulting," she said, and her voice came out steady, low, negotiated, the voice of a woman talking a man down from a ledge.
+
+Static. A woman breathing. And underneath the breathing, very faint, very far away, the sound of a bell.
+
+Maya did what a negotiator does when a room goes quiet. She listened. She let the other person fill the silence. She waited for the cue.
+
+The cue came.
+
+"You still talk like my sister taught you."
+
+Maya's hand stopped around the phone. But her other hand — the hand she kept in her pocket, the hand that held the pen — began to move. She had a notebook on the desk. She had a recorder in the drawer. She had spent eight years recording briefings, statements, decompressions; it was what she did when a room went quiet.
+
+She pressed record.
+
+The call continued for eleven minutes. The woman spoke in static and bells and phrases only two sisters had ever known. Maya asked questions. She kept her voice level. She took notes in the notebook, in the handwriting she had signed case reports with for eight years.
+
+When the line went dead, Maya looked at the notebook. She had written: *2:14. Unknown number. Female voice. Bell in background. Phrase: "We finish what we start."*
+
+She labeled the recording file the same way she had labeled evidence for eight years.
+
+*2:14.*
+
+Maya sat in the rented room above the closed dry cleaner's and listened to the recording again, and for the first time since the call, she felt something underneath the professionalism — not fear exactly. Something older. Something that had been waiting three years for a phone to ring.
+
+She had spent eight years recording other people's worst nights. Now someone was recording hers.
+
+And she, the negotiator, had pressed record first.
+
 ## Chapter 3 — The Pier, Three Years Earlier
 
 Two days before the warehouse, Lena Renner made her sister take her to the old pier.
@@ -191,8 +227,6 @@ Maya looked at her sister. Lena was younger than Maya by four years and had alwa
 "It already has," Maya said.
 
 Lena didn't ask what she meant. She skipped another stone, and this time Maya watched her sister instead of the phone in her bag, and that was the last easy afternoon they had.
-
-*[Illustration: The pier. The day before she disappeared.]*
 
 ## Chapter 4 — The Sunset Photograph
 
@@ -441,6 +475,50 @@ Maya looked at the two cups of coffee going cold between them, and for the first
 "The editor," she agreed. "And the editor knows my sister's voice better than I do."
 
 *[Illustration: The warehouse fire. Three years ago.]*
+
+## Chapter 8 — The Gunman
+
+The gunman in the glass office had been a warehouse picker named Samuel Ortiz, twenty-nine years old, with a debt he could not pay and a supervisor who had fired him without warning.
+
+His statement was two pages long. It was the least dramatic document in the entire case file, and it was the only one that mentioned the phone.
+
+"The woman outside," Ortiz had said, "she was good. She talked like she owned the room. I didn't like her, but I had to listen. She had the hostages calm. She had me calm. For a while I thought — I thought maybe this would end without anyone getting hurt."
+
+Ortiz had described the negotiation in detail: the demands, the car, the passage out of the city. He had described the hostages, two warehouse employees who had stayed late and had done nothing wrong. He had described the moment he had decided to let them go — the moment Maya had talked him into it, inch by inch, the way you talk a man down from a ledge.
+
+And then, near the end of his statement, he had written:
+
+"At about two in the morning her phone rang. I saw her look at it. She didn't answer right away. She — she paused. Like she was listening to something. She never told us what. After that she was different. Quieter. She said something to me that I didn't understand. Then the shooting started."
+
+Maya read the sentence again and again.
+
+*She paused. Like she was listening to something. She never told us what.*
+
+The gunman had not known. The hostages had not known. The report had not known. But someone — someone who had been in the glass office that night, or someone who had read the file afterward — had known that Maya had paused, and had known enough to write it down.
+
+Maya looked at the two pages of Ortiz's statement on the table between them and Elias.
+
+"He saw me pause," she said. "At 2:14. She paused like she was listening to something."
+
+"Maybe she was. Maybe the phone was ringing and she didn't want to answer it in front of the gunman."
+
+"Maybe. But the tape says she answered. And the tape says she said my sister's name. And the gunman says she paused before the shooting started."
+
+Elias looked at the statement. "So there were three things happening at 2:14. The phone. The pause. The shooting. And all three of them are in the file, and none of them fit."
+
+Maya thought of the note in the margin — *She called me that night. I didn't pick up* — and of the tape in the compartment, and of the gunman's two pages, and of the four pages of report that had ended her career.
+
+"It all fits," she said slowly. "It just doesn't fit the way they wrote it."
+
+Elias looked at her. "What way?"
+
+"The way someone wrote it afterward. Not the way it happened."
+
+Maya picked up Ortiz's statement and read the last line again.
+
+*Then the shooting started.*
+
+She had spent three years remembering the gun. She had never once remembered the pause. And now, in the gunman's own words, the pause was there — small, careful, undeniable — like a door left open in a room she had spent three years locking.
 
 ## Chapter 4 — Audio Forensics
 
@@ -817,6 +895,8 @@ He had called his daughter's phone.
 It had rung in her room, in his house, in his life, and a woman — a stranger, a voice built out of a eleven-year-old's consonants — had answered it and had said, very gently:
 
 *Yes, Tomas. She's waiting for you upstairs.*
+
+*[Illustration: Someone is calling his name from above.]*
 
 ## Chapter 6 — The Warehouse
 
@@ -1262,6 +1342,8 @@ Maya looked across the water at the bell tower. It stood small and black and pat
 
 The line went dead.
 
+*[Illustration: The box under the third piling.]*
+
 ## Chapter 9 — Elias's Confession
 
 Maya found Elias Ward parked outside her office at eight in the morning, engine running, hands on the wheel, looking like a man who had been sitting there long enough to become part of the furniture.
@@ -1371,6 +1453,106 @@ Maya thought of the note in the margin, in a handwriting she knew better than he
 Elias nodded. Once. The way a man nods when he has run out of arguments and still loves the person making them.
 
 "All of us," he agreed. "Including the ones who aren't."
+
+## Chapter 20 — The Statement
+
+The resignation statement was one page long, and Maya had signed it three years ago, and she had not read it since.
+
+She took it out of the file folder on the desk — the original, the carbon copy, the page with her signature at the bottom in the handwriting she had used for eight years — and she read it in the rented room above the closed dry cleaner's, with the cold coffee beside her and the water stain on the ceiling shaped like a bad decision.
+
+*I, Maya Renner, hereby resign my position as Senior Negotiator with the City Police Department, effective immediately, due to circumstances beyond my control and in the interest of the department's integrity.*
+
+She read it twice. It was careful language. It was the language of a person who had been trained to write statements that protected her and the department and no one else.
+
+*I take full responsibility for the outcome of the warehouse incident of the fourteenth. I am available for further inquiry.*
+
+Maya stopped at that line. *Full responsibility for the outcome.* Not for what she had said. Not for what she had done. For the **outcome** — the death, the fire, the file, the sister. The outcome was a thing that had happened to her. It was not a thing she had chosen.
+
+She read the rest of the page. There was a paragraph about cooperation. There was a paragraph about the department's right to retain her equipment. There was a line about her forwarding address.
+
+And there was one mention of Lena.
+
+*My sister, Lena Renner, is not a party to this statement and is not affected by it.*
+
+Maya read that line again. *Not a party. Not affected.* She had written her sister out of her own life in four careful words, in the same handwriting she had used to sign case reports at three in the morning, and she had not noticed, because she had been too busy being the negotiator to notice what the negotiator was doing to her family.
+
+She thought of the pier. The sunset photograph. The words she had kept back. The phone she had let ring.
+
+"I wrote me out of it," she said quietly. "I wrote Lena out of it. I made it about the outcome and not about her."
+
+Elias, in the doorway, said nothing. Some conversations required a door between you and the person you were talking to. This one required the door to be open.
+
+Maya folded the statement and put it back in the folder. Then she took it out again and held it up to the light.
+
+"The last line," she said. "'I am available for further inquiry.' I wrote that I was available. Three years ago. For a case that had already ended. For a sister who was already —"
+
+She stopped. The rest of it had the texture of a room with the furniture taken out.
+
+"I wrote that I was available," she said again. "And now someone is using my availability. My number. My line. My — everything I signed away."
+
+Elias looked at the page in her hands. "Then we take it back. Not the statement. The availability."
+
+Maya looked at her signature at the bottom of the page — the loose capital M, the pressed capitals, the handwriting of a woman who had signed case reports at three in the morning and underlined things twice because she did not trust the first underline.
+
+"All right," she said. "We take it back."
+
+## Chapter 21 — The Office
+
+Maya went back to the rented room above the closed dry cleaner's to get the original statement file.
+
+She had not been back in three years. The stairs were the same stairs. The landing was the same landing. The door was the same door, with the same name plate — *RENNER CRISIS CONSULTING* — faded in the sun, the letters peeling at the edges like something that had been left outside too long.
+
+She unlocked it with the key she had kept. The room smelled of dust and cold coffee and the particular staleness of a place that had been waiting.
+
+The desk was where she had left it. The water stain was on the ceiling, shaped like a bad decision. The chair was behind the desk, where she had left it.
+
+And the folder was on the desk, where she had not left it.
+
+Maya opened the folder. Inside were photocopies of her case file — the warehouse report, the statements, the photographs — copied and stacked in a neat pile, as if someone had been reading her life and taking notes.
+
+On top of the pile was a single sheet of paper. Not a copy. An original. A note, in handwriting Maya knew better than her own.
+
+*You took your time.*
+
+Maya read it twice. The loose capital M? No — this was not her handwriting. This was the handwriting of someone who had learned it from her, the way a student learns a teacher's hand, the way a model learns a voice.
+
+Elias stood in the doorway behind her. "Someone has been here."
+
+"Someone has been reading my file."
+
+"Someone has been —" He stopped. Looked at the chair. Looked at the desk. "The chair's moved."
+
+Maya looked at the chair. It was not behind the desk anymore. It was beside it, turned toward the window, facing the street — facing the door of the dry cleaner's downstairs, facing the place where a person could stand and be seen and the place where a person could stand and be seen *by someone else*.
+
+"Someone has been sitting here," Maya said. "Someone has been sitting in my chair, facing my door, reading my file."
+
+Elias picked up the note. "You took your time. That's what the caller said at the warehouse. The same words. The same hand — well. Not the same hand. The same —"
+
+"The same voice, maybe. The same plan."
+
+They gathered the copies and the note and put them in a bag, because Maya had learned, over three years, that certain things were evidence and certain things were just things that had happened to you.
+
+As they reached the door, downstairs, the shutter of the closed dry cleaner's began to move.
+
+Not much. A rattle. A shift. The sound of metal on metal, slow and deliberate, the way a shutter moves when someone is opening it from the inside.
+
+Maya looked at Elias. Elias looked at the stairs.
+
+"Someone is down there," she said quietly. "Someone is opening the dry cleaner's."
+
+Elias put his hand on the door. "Then we don't go down. We go —"
+
+"We go up," Maya said. "To the roof. If someone is opening the dry cleaner's, they want us to come down. And if they want us to come down, they know where we are."
+
+Elias looked at the stairs. At the door. At the note in his hand.
+
+"The roof," he agreed. "Together."
+
+Maya picked up her phone. The screen was dark. The message was still there, unopened, sitting in her inbox like a stone in a shoe.
+
+*You took your time. I only get to say this once.*
+
+They went up. Two sets of boots on the stairs, one landing at a time, and below them, in the dry cleaner's, the shutter kept moving — slow, deliberate, opening a door that had been closed for three years.
 
 ## Chapter 13 — Cross
 
@@ -1491,6 +1673,40 @@ Elias looked at the empty property bag on the table. "Then we finish it. Not for
 Maya picked up the brass key. It was small and ordinary and it had opened more than anyone in this room understood.
 
 "For her," she agreed. "And for everyone who was in the room and didn't know it."
+
+## Chapter 24 — The Key
+
+The brass key was small and ordinary and it had opened more than anyone in the room understood.
+
+Maya and Elias took it to the tower gate at dusk — the chain across the path, the old padlock, the trees beyond it, the tower small and black against the sky. Elias had the key in his hand. Maya had the notebook under her arm. Priya was on the phone, tracing the route.
+
+"Try it," Maya said.
+
+Elias fitted the brass key into the padlock. It went in easily. It turned easily. The padlock opened with a click that was almost insultingly small for a lock that had been guarding a tower for thirty years.
+
+The chain came away. The gate swung open. Beyond it, the path went up into the trees, and beyond the trees was the tower, with a light in one window.
+
+Maya stood at the gate and looked down the path. "It fits."
+
+"It fits," Elias agreed. "A padlock. On a gate. Not a door. Not a chamber. A gate."
+
+Maya crouched and examined the key in the light. The metal was bright. Not tarnished. Not three years old. The cut was clean, the teeth sharp, the brass bright as if it had been made last week.
+
+"This key is new," she said.
+
+Elias looked at it. "The label was unreadable. The tag was old. But the key —"
+
+"The key was cut after the fire. Cross didn't have this key three years ago. Someone made it for him. Someone put it in his wallet and logged it as evidence and waited."
+
+Maya stood at the open gate and looked up the path. "Someone built a key for a dead man. Someone logged it in an evidence room. Someone let my sister sign for it. And someone has been waiting for her to use it."
+
+Elias looked at the path beyond the gate. "Or someone wanted her to use it. And then —" He stopped. "Then someone else."
+
+Maya looked at the tower. At the light in the window. At the bell that had been ringing under every call since two in the morning.
+
+"Then we go up," she said. "Together. And we find out who cut the key."
+
+Elias closed the gate behind them — not to lock it, just to close it — and they walked up the path into the trees, two sets of boots on the leaves, and above them the tower kept its light on, as if it had been expecting them for three years.
 
 ## Chapter 10 — The Bell Tower
 
@@ -1947,6 +2163,8 @@ Elias looked at the open door. "Then he wants us to understand something."
 The last entry on the printed log was timestamped the current hour. The line was labelled *self*. The duration was blank. The status was not.
 
 The status said: *queued*.
+
+*[Illustration: The room where the line was worn.]*
 
 ## Chapter 16 — The Second Line
 
