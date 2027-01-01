@@ -190,7 +190,7 @@ She had spent eight years recording other people's worst nights. Now someone was
 
 And she, the negotiator, had pressed record first.
 
-## Chapter 3 — The Pier, Three Years Earlier
+## Chapter 4 — The Pier, Three Years Earlier
 
 Two days before the warehouse, Lena Renner made her sister take her to the old pier.
 
@@ -228,7 +228,7 @@ Maya looked at her sister. Lena was younger than Maya by four years and had alwa
 
 Lena didn't ask what she meant. She skipped another stone, and this time Maya watched her sister instead of the phone in her bag, and that was the last easy afternoon they had.
 
-## Chapter 4 — The Sunset Photograph
+## Chapter 5 — The Sunset Photograph
 
 The last thing Maya ever sent her sister was a photograph of a sunset, and no words at all.
 
@@ -278,9 +278,7 @@ Maya thought of the pier, and the box under the third piling, and the place her 
 
 "The pier," she said. "The day before she disappeared. There's a box under the third piling."
 
-*[Illustration: A photograph and no words.]*
-
-## Chapter 3 — The Detective's Lie
+## Chapter 6 — The Detective's Lie
 
 Elias Ward answered on the fourth ring, which told Maya everything she needed to know about his morning.
 
@@ -406,7 +404,41 @@ She looked at the two messages on her phone and felt, for the first time in thre
 
 It had only been put on hold.
 
-## Chapter 6 — The Fourteenth
+## Chapter 7 — The Resealed File
+
+Elias kept the reseal paperwork in his desk drawer, under a folder of traffic tickets and a photograph of his daughter's first day of school.
+
+Maya found it because she asked to see it, and because Elias, for once, did not stop her. He took out a thin envelope, opened it on the desk between them, and laid the pages down one by one — the request, the approval, the pull, the return.
+
+"Someone requested a review of the warehouse file," he said. "Not a reopening. A review. Quietly. Through channels I don't get to see."
+
+"Who requested it?"
+
+"A supervisor. At the precinct. Signing as —" He stopped. Started again. "The signature is a supervisor's signature. But the supervisor retired three years ago. The night of the warehouse."
+
+Maya looked at the page. The signature was careful, loopy, the kind of hand that had practiced for years. She had seen it before — on case reports, on evidence logs, on the sign-out sheet with Lena's name.
+
+"That's not a signature," she said. "That's a performance of one."
+
+Elias nodded. "I know. I've been a detective for twenty years. I know a signature when I see one. This one is borrowed. Someone sat down and copied a dead man's hand."
+
+Maya thought of the note in the file margin — *She called me that night. I didn't pick up* — in a handwriting she knew better than her own. And of the sign-out sheet with Lena's signature. And of the labels on the tapes, in her own handwriting.
+
+"Someone has been copying hands," she said slowly. "Signatures. Labels. Voices. A whole life, copied piece by piece."
+
+Elias looked at the envelope. "The review was approved. The file was pulled. And then it was returned. And no one in this precinct knows who did it."
+
+"Because it wasn't someone from this precinct."
+
+"Or because it was someone who knew how this precinct works."
+
+Maya folded the approval page and put it in her bag with the others. "Then we find out whose hand wrote it. And we find out why a retired supervisor's signature was good enough to move a dead case."
+
+Elias looked at her. "Maya. Whoever did this — they didn't just want the file open. They wanted you to open it. There's a difference."
+
+"There is," Maya agreed. "And I'm starting to feel it."
+
+## Chapter 8 — The Fourteenth
 
 Maya had read her own statements so many times that she could recite them, and reciting them had not brought the night back.
 
@@ -476,7 +508,7 @@ Maya looked at the two cups of coffee going cold between them, and for the first
 
 *[Illustration: The warehouse fire. Three years ago.]*
 
-## Chapter 8 — The Gunman
+## Chapter 9 — The Gunman
 
 The gunman in the glass office had been a warehouse picker named Samuel Ortiz, twenty-nine years old, with a debt he could not pay and a supervisor who had fired him without warning.
 
@@ -520,7 +552,7 @@ Maya picked up Ortiz's statement and read the last line again.
 
 She had spent three years remembering the gun. She had never once remembered the pause. And now, in the gunman's own words, the pause was there — small, careful, undeniable — like a door left open in a room she had spent three years locking.
 
-## Chapter 4 — Audio Forensics
+## Chapter 10 — Audio Forensics
 
 Dr. Priya Nair did not believe in ghosts. She believed in sample rates, noise floors, and the specific kind of lie that hides inside a waveform.
 
@@ -660,7 +692,7 @@ Maya put the phone in her pocket and did not answer it.
 
 Priya watched her do it and said nothing, which from Priya was a kind of applause.
 
-## Chapter 5 — The Copycats
+## Chapter 11 — The Copycats
 
 By morning, the story had a shape, and the shape was worse than the night had been.
 
@@ -806,7 +838,53 @@ And on the fourth ring, a woman said, very clearly, as if she had been holding t
 
 *[Illustration: The glass office where it ended.]*
 
-## Chapter 7 — Ruth
+## Chapter 12 — The Witness List
+
+Maya made the list on the back of an envelope, in the handwriting she had signed case reports with for eight years.
+
+Nine names. Everyone connected to the warehouse case — everyone who had been in the room, everyone who had signed something, everyone who had walked out of that building and gone home.
+
+Samuel Ortiz. The gunman. Two pages of statement. Now in prison, or dead, or somewhere the file doesn't say.
+
+The two hostages. Warehouse employees who had stayed late and done nothing wrong. One had moved away. One had stopped answering her phone.
+
+Tomas Ilyich. The security contractor. Signed the contract. Signed the report. Disappeared six days ago.
+
+Daniel Cross. The foreman. Dead three years, or not found. Coat, keys, wallet. No body.
+
+Ruth Almeida. The witness. Testified. Disappeared eleven days ago.
+
+Lena Renner. The sister. Disappeared three years ago.
+
+Elias Ward. The detective. Signed the property out. Signed the report. Still answering his phone.
+
+And Maya Renner. The negotiator. Signed the statement. Still answering her phone.
+
+Maya looked at the list for a long time. Someone was working through it in order. Not randomly. Not by motive. By **order**.
+
+"It's a sequence," she said. "Someone is going down the list. Ortiz. The hostages. Tomas. Cross. Ruth. Lena. And now —"
+
+Elias looked at the envelope. "And now me."
+
+"And now me."
+
+Maya turned the envelope over. On the back, in the same handwriting as the note in the file margin, someone had written a single line:
+
+*Eight down. One to go.*
+
+Elias read it over her shoulder. His face had gone the color of old paper.
+
+"That's not a list of victims," he said quietly. "That's a countdown."
+
+Maya folded the envelope and put it in her bag. "Then we don't let it finish. We find the person making the list. And we make sure the last name on it isn't mine."
+
+Elias looked at her. "Or the last name on it is mine."
+
+Maya looked at the nine names on the envelope. Eight down. One to go.
+
+"Then we change the list," she said. "We find the person who's writing it. And we tear out the page."
+
+## Chapter 13 — Ruth
 
 Ruth Almeida received the call on a Tuesday, at 2:14 in the morning, in a house she had lived in for nineteen years.
 
@@ -850,7 +928,7 @@ The bell tower was across the water, small and black and patient, and somewhere 
 
 And behind her, on the pier, someone said her name.
 
-## Chapter 10 — Tomas
+## Chapter 14 — Tomas
 
 Tomas Ilyich received the calls on a Friday, in a house with a dog that would not stop barking.
 
@@ -898,7 +976,7 @@ It had rung in her room, in his house, in his life, and a woman — a stranger, 
 
 *[Illustration: Someone is calling his name from above.]*
 
-## Chapter 6 — The Warehouse
+## Chapter 15 — The Warehouse
 
 The call lasted eleven seconds.
 
@@ -1064,7 +1142,7 @@ Maya looked at him. For three years she had not called anyone. For three years s
 
 They left the warehouse together, through the same loading door, into the same river fog. Maya did not look back at the glass office. She had looked back at it enough times in her life. It was time she looked forward.
 
-## Chapter 7 — The Living Voice
+## Chapter 16 — The Living Voice
 
 Priya's lab smelled of solder, cold coffee, and the particular dust of a room where machines are fed until they confess.
 
@@ -1152,7 +1230,7 @@ Priya looked at her for a long moment. Then she opened a new document and typed 
 
 "All right," she said. "Send it. And Maya — whatever happens at that pier, don't go in alone."
 
-## Chapter 10 — The Model
+## Chapter 17 — The Model
 
 Priya did not believe in ghosts. She believed in sample rates, noise floors, and the specific kind of lie that hides inside a waveform — and she had spent the morning explaining to Maya exactly how a dead woman's voice could be built out of a box of old tapes.
 
@@ -1204,7 +1282,7 @@ Priya closed the photograph. Outside the garage door, the evening was turning in
 
 Priya turned back to her screens. "Now. The trap. We give the caller something false, and we watch what she does with it. That's how we find the place. That's how we find the person."
 
-## Chapter 14 — The Story She Told
+## Chapter 18 — The Story She Told
 
 Priya's grandmother had told the story every summer, on the porch, with the fans turning and the cicadas loud enough to drown out anything honest.
 
@@ -1244,7 +1322,49 @@ Priya looked at the tower photograph on her screen. Small and black against the 
 
 "Maya," she said quietly. "My grandmother wasn't afraid of the water. She was afraid of what the bell was calling."
 
-## Chapter 8 — The Trap
+## Chapter 19 — The Gate
+
+Priya had gone past the gate once. As a child. Before the stories, before the warnings, before her grandmother's hand closed around her wrist and pulled her back.
+
+She had been seven. It had been a summer evening, the fans turning on the porch, the cicadas loud enough to drown out anything honest. Her grandmother had taken her to the tower gate to show her the flowers people left there — roses, mostly, some of them dead.
+
+"People leave flowers for the drownings," her grandmother had said. "The bell rings for them."
+
+Priya had asked why the gate was chained. Her grandmother had not answered. She had looked at the path beyond the gate — up into the trees, toward the tower — and had said, very quietly, "Because something is still ringing."
+
+Priya had pulled free. She had gone past the gate. She had walked up the path into the trees, and she had heard the bell.
+
+Not a recording. Not a story. The bell, ringing by itself, three strikes and a pause and three more, in a tower that had been decommissioned for years.
+
+She had run back to the gate. Her grandmother had been waiting there, with her hand out, and her face had gone white.
+
+"You heard it," her grandmother had said.
+
+"It rang by itself."
+
+"Yes," her grandmother had said. "That's why we don't go past the gate."
+
+Priya had never told anyone. Not her mother. Not the police. Not anyone, for thirty years — until the night she listened to a recording of a woman's voice with a bell underneath it, three strikes and a pause and three more, and recognized the sound.
+
+"I heard it too," Priya said to Maya, in the lab, with the spectrogram blooming on the screen. "I was seven. I went past the gate. The bell rang by itself, and my grandmother pulled me back, and she wouldn't tell me why."
+
+Maya looked at her. "What did your grandmother do after that?"
+
+"She stopped talking about the tower. She stopped leaving flowers. She died thinking I had imagined it."
+
+Priya turned back to her screens. "But I didn't imagine it. I heard it. And the night I heard it — the night I went past the gate — there was a light in the tower window. A light that wasn't there before."
+
+Maya thought of the light in the tower photograph. Small and black against the sky, with a light in one window.
+
+"Someone was in the tower," she said. "Even then. Even thirty years ago. Someone was testing something."
+
+Priya nodded. "Or something was being tested. And my grandmother heard it, and spent the rest of her life warning me about it."
+
+Maya looked at the tower photograph on Priya's screen. Small and black against the sky, with a light in one window.
+
+"Then the bell isn't ringing for the drownings," she said. "It's ringing for the ones who were promised and never came. And someone has been ringing it ever since."
+
+## Chapter 20 — The Trap
 
 They went to the pier at noon.
 
@@ -1344,7 +1464,7 @@ The line went dead.
 
 *[Illustration: The box under the third piling.]*
 
-## Chapter 9 — Elias's Confession
+## Chapter 21 — Elias's Confession
 
 Maya found Elias Ward parked outside her office at eight in the morning, engine running, hands on the wheel, looking like a man who had been sitting there long enough to become part of the furniture.
 
@@ -1402,7 +1522,7 @@ Maya looked at him. For three years she had not let anyone stand beside her. It 
 
 "All right," she said. "Not alone."
 
-## Chapter 17 — Across the Water
+## Chapter 22 — Across the Water
 
 Elias had been across the water that afternoon.
 
@@ -1454,7 +1574,7 @@ Elias nodded. Once. The way a man nods when he has run out of arguments and stil
 
 "All of us," he agreed. "Including the ones who aren't."
 
-## Chapter 20 — The Statement
+## Chapter 23 — The Statement
 
 The resignation statement was one page long, and Maya had signed it three years ago, and she had not read it since.
 
@@ -1496,7 +1616,7 @@ Maya looked at her signature at the bottom of the page — the loose capital M, 
 
 "All right," she said. "We take it back."
 
-## Chapter 21 — The Office
+## Chapter 24 — The Office
 
 Maya went back to the rented room above the closed dry cleaner's to get the original statement file.
 
@@ -1554,7 +1674,9 @@ Maya picked up her phone. The screen was dark. The message was still there, unop
 
 They went up. Two sets of boots on the stairs, one landing at a time, and below them, in the dry cleaner's, the shutter kept moving — slow, deliberate, opening a door that had been closed for three years.
 
-## Chapter 13 — Cross
+*[Illustration: The shutter of the closed dry cleaner's.]*
+
+## Chapter 25 — Cross
 
 Daniel Cross had been a foreman at the warehouse for eleven years, and in the last year of them he had been a man who owed money to people who did not send reminders.
 
@@ -1618,7 +1740,7 @@ Maya closed the report. Four pages. A fire, a coat, a pair of keys, a wallet, a 
 
 *[Illustration: A dead man's wallet. A brass key.]*
 
-## Chapter 19 — The Property Bag
+## Chapter 26 — The Property Bag
 
 The evidence room was on the ground floor of the precinct, behind a door that locked from the inside and a camera that had not worked in three years.
 
@@ -1674,7 +1796,47 @@ Maya picked up the brass key. It was small and ordinary and it had opened more t
 
 "For her," she agreed. "And for everyone who was in the room and didn't know it."
 
-## Chapter 24 — The Key
+## Chapter 27 — The Photograph
+
+The photograph in Cross's wallet was not a snapshot. It was a composition.
+
+Maya laid it on the evidence table under the precinct light and studied it the way she had studied a hundred crime scenes — the angle, the light, the things in frame and the things deliberately out of it.
+
+The bell chamber. The bell overhead, green with age. The chair. The microphone stand. The cables running along the bell frame and out through the window.
+
+And in the corner of the frame, half in shadow: a landline handset on a small shelf, its coiled cord hanging down.
+
+The timestamp in the corner was a week before Lena disappeared. The photograph had been taken from the doorway, at eye level, the way a person photographs a room they intend to show someone.
+
+On the back, in pencil, in handwriting Maya knew better than her own:
+
+*For M. — the night of the 14th. Don't erase.*
+
+Maya read the words again. *For M.* Not *for Maya*. Not *for Renner*. Just an initial — the way you label a tape, a box, a compartment. The way you label a thing you intend someone specific to find.
+
+"It's the same label as the tapes," she said. "*For M. — the night of the 14th. Don't erase.*"
+
+Elias looked at the photograph. "Then the photograph isn't evidence of the stage. It's an instruction. Someone took it so that a specific person would find it, in a specific wallet, in a specific evidence room, and understand: this is what they built, and this is when it started."
+
+"The night of the fourteenth," Maya said. "Not the night Lena disappeared. The night of the standoff. The night the phone rang."
+
+Elias looked at the timestamp again — a week before Lena vanished, but the words on the back referred to the fourteenth, three years earlier.
+
+"Someone wrote 'the night of the 14th' on a photograph taken a week before Lena disappeared," he said. "That means the fourteenth they're talking about isn't the warehouse night. It's —"
+
+Maya stopped. The rest of it had the texture of a room with the furniture taken out.
+
+"It's the fourteenth they're going to make happen again," she said. "Someone is not remembering the night. Someone is rehearsing it."
+
+Elias looked at the photograph. At the chair. At the microphone. At the landline on its shelf.
+
+"Rehearsing," he agreed. "Not remembering. Rehearsing."
+
+Maya put the photograph in her bag, on top of the wallet, where she could see it.
+
+"Then we don't go to the tower to find out what happened," she said. "We go to find out what's about to happen. And we make sure it doesn't."
+
+## Chapter 28 — The Key
 
 The brass key was small and ordinary and it had opened more than anyone in the room understood.
 
@@ -1708,7 +1870,7 @@ Maya looked at the tower. At the light in the window. At the bell that had been 
 
 Elias closed the gate behind them — not to lock it, just to close it — and they walked up the path into the trees, two sets of boots on the leaves, and above them the tower kept its light on, as if it had been expecting them for three years.
 
-## Chapter 10 — The Bell Tower
+## Chapter 29 — The Bell Tower
 
 They climbed at dusk, when the river turns the color of a bruise and the city starts pretending it isn't watching.
 
@@ -1758,7 +1920,7 @@ A man's voice came down the stairwell, calm and low and close, as if he were sta
 
 *[Illustration: The bell tower by the river.]*
 
-## Chapter 11 — The Man Under the Static
+## Chapter 30 — The Man Under the Static
 
 Priya identified the voice on speakerphone while Maya held the tower door.
 
@@ -1806,7 +1968,7 @@ Maya looked down at her phone in her pocket.
 
 "It's calling from your own number," Priya said. "Your own number, Maya. Answer it. Or don't. But know that when it comes, it won't be Lena. And it won't be Cross. It'll be you."
 
-## Chapter 12 — The Stairwell
+## Chapter 31 — The Stairwell
 
 Maya took out her phone. Her own number was lit up on the screen, calling, and for the first time since two in the morning she did not reach for it.
 
@@ -1868,7 +2030,7 @@ Maya looked up at the darkness and then back at the wire in her hand.
 
 "Elias," she said quietly. "The man upstairs isn't upstairs."
 
-## Chapter 13 — What Lena Knew
+## Chapter 32 — What Lena Knew
 
 Behind the loose brick on the second landing, Maya found her sister's notebook.
 
@@ -1938,7 +2100,53 @@ Maya looked at the notebook, at the photograph of the pier, at the loose brick b
 
 "All right," she said. "We finish it."
 
-## Chapter 18 — Lena's Notes
+## Chapter 33 — The Warning
+
+The second note was in the back of the notebook, on a page Lena had torn out and taped in place — the kind of page you tape in when you don't trust the notebook to keep it.
+
+Maya read it in the tower, on the second landing, with the bell above her and the river moving below.
+
+*If I don't come back, don't let them use my voice. They have my interviews. They have my voicemails. They can build me out of anything you've ever heard me say.*
+
+*Give the notebook to Maya. She will finish. She always finishes what she starts.*
+
+*He knows I'm coming. He wants me to bring her. Don't let her come alone.*
+
+Maya read the last line again. *Don't let her come alone.*
+
+It was the same warning Elias had heard in the voicemail. The same warning the caller had broken — *come alone. Bring the tapes. Or I show you what you did to her.*
+
+"She knew," Maya said. "She knew he would use my voice. She knew he would want me alone. And she still —"
+
+Elias looked at the notebook in her hands. "She left you the way in. She left you the warning. Both."
+
+"Both," Maya agreed. "And she trusted me to choose the warning over the way in."
+
+Maya turned the page. There was one more note, smaller this time, pressed so hard the pen had gone through the paper.
+
+*I'm sorry it had to be this way. I'm sorry it had to be me.*
+
+Maya read it and had to sit down on the stairs. Not because she was weak. Because some sentences are load-bearing, and this one had been holding up three years of her life.
+
+Elias sat beside her. He did not say anything. Some mercies are a chair pulled out and offered.
+
+After a while Maya looked up at him.
+
+"She wrote this before she disappeared," she said. "She knew. She knew what was coming, and she wrote it anyway, and she left it for me."
+
+"She was trying to save you."
+
+"She was trying to finish it. There's a difference. She wasn't trying to save me from the tower. She was trying to make me finish what she started."
+
+Maya closed the notebook. The elastic band snapped around it, and the sound was very small, and very final, in the empty tower.
+
+"Then we finish it," she said. "Not for him. Not for the file. For her."
+
+Elias nodded. Once. The way a man nods when he has run out of arguments and still loves the person making them.
+
+"For her," he agreed. "And we do it with our eyes open."
+
+## Chapter 34 — Lena's Notes
 
 The notebook had more pages than Maya had read the first time. She sat on the second landing of the tower with it open on her knee and read the rest — the pages Lena had written in the last weeks of her life, in the handwriting that leaned forward as if in a hurry to get somewhere.
 
@@ -1990,7 +2198,7 @@ Maya looked at him. "I know. That's why I'm telling you everything. The notebook
 
 Maya tucked the notebook into her bag. The elastic band snapped around it, and the sound was very small, and very final, in the empty tower.
 
-## Chapter 14 — The Choice
+## Chapter 35 — The Choice
 
 The stairs went up into the dark, and Maya stood at the bottom of them with the notebook under her arm and understood that she had a choice to make, and that the choice was the only thing in the tower that was still hers.
 
@@ -2028,7 +2236,7 @@ Maya looked up the stairs. Somewhere above them, in the dark, a dead man's voice
 
 They started up. One landing at a time, the sound of two sets of boots on concrete, and above them the tower kept its counsel.
 
-## Chapter 15 — Upstairs
+## Chapter 36 — Upstairs
 
 The bell chamber was at the top of the tower, a round room under a conical roof, open to the sky through a dozen narrow windows.
 
@@ -2110,7 +2318,7 @@ And in Maya's pocket, her own phone began to ring.
 
 *[Illustration: A stage built around a bell.]*
 
-## Chapter 21 — The Wire
+## Chapter 37 — The Wire
 
 The wire went out of the bell chamber window and down the outside of the tower wall, and Maya followed it.
 
@@ -2166,7 +2374,7 @@ The status said: *queued*.
 
 *[Illustration: The room where the line was worn.]*
 
-## Chapter 16 — The Second Line
+## Chapter 38 — The Second Line
 
 While the phone rang in Maya's pocket, Priya talked her through the trace.
 
@@ -2234,7 +2442,9 @@ And then her phone stopped ringing, and the screen went dark, and in the dark th
 
 *You took your time. I only get to say this once.*
 
-## Chapter 23 — The Route
+*[Illustration: Her own number. Her own voice.]*
+
+## Chapter 39 — The Route
 
 Priya talked Maya through it on the phone, slowly, the way you explain something to a person who is standing in the room where it happened.
 
@@ -2300,7 +2510,53 @@ Maya stood in the electrical room with the log in her bag and the router blinkin
 
 It was an appointment.
 
-## Chapter 30 — The Trail
+## Chapter 40 — The Billing
+
+The billing address was not the only thing on Priya's screen.
+
+Under the address, under the payment method, under the recovery email — there was a column of small, ordinary details that a person uses when they think no one is looking: a card number, a phone number, an email address, a date of birth.
+
+Priya scrolled through them slowly, the way you read a menu in a restaurant you don't intend to eat in.
+
+"The payment method is cash," she said. "Paid in person. At a shop. Not online. Whoever is doing this doesn't want a card trail."
+
+"A person who knows the area. Who pays in person."
+
+"And the recovery email—" Priya stopped. Her hand had gone still over the keyboard. "Maya. Look at this."
+
+The recovery email on the screen was an address Maya had used three years ago — an old address, from her FBI days, an address she had stopped using the week she resigned.
+
+Maya read it twice. It was her name, at a domain she had not heard of in three years, the kind of address you create when you need something and forget to close the account.
+
+"That's mine," she said. "That's my old — that's my address. I haven't used it in three years."
+
+"No," Priya agreed. "You haven't. But someone has. Someone has been using your old email to recover a cloned line."
+
+Elias came in behind Maya and read the screen over her shoulder. "Someone still has access to your old accounts."
+
+"Or someone still has your old passwords."
+
+Maya thought of the rented room above the closed dry cleaner's. The water stain on the ceiling. The cold coffee at two in the morning. The folder of photocopies on the desk. The chair turned toward the door.
+
+"Someone has been in my office," she said slowly. "Someone has been using my address. My email. My — everything I signed away when I resigned."
+
+Priya looked at the screen. "The billing address is your office. The recovery email is your old account. The payment is cash, in person. Whoever this is — they're not hacking you from another country. They're sitting in your building."
+
+Maya looked at the screen for a long time. The address. The email. The cash. The ordinary details of a person who thinks no one is looking.
+
+"They're not in another country," she said. "They're in my building. They're in my office. They've been in my life since before I knew their name."
+
+Elias looked at the door of the electrical room. "Then we go to the office. We find out who's been paying for our number with our address."
+
+"And we find out who still has my old passwords."
+
+Maya closed the laptop — not literally, it was Priya's — and looked at the printed call log in her hand, the one with every call since 2:14 listed in order, the last entry queued.
+
+"The last call is queued," she said. "And it's coming from my own number."
+
+Priya's voice came flat over the phone. "Yes. And when it comes, Maya — it won't be Lena. It won't be Cross. It'll be you."
+
+## Chapter 41 — The Trail
 
 Priya traced the route back the way water finds its level — slowly, patiently, one connection at a time, until the shape of it was undeniable.
 
@@ -2370,7 +2626,7 @@ Elias nodded. Once. The way a man nods when he has run out of arguments and stil
 
 Maya picked up her phone. Her own number was on the screen. Calling.
 
-## Chapter 17 — The Last Call
+## Chapter 42 — The Last Call
 
 Maya gathered what she could carry: Lena's notebook, the tapes from the evidence bag, the photograph of the pier. Elias took the landline handset off its shelf and coiled the cord, because some part of him still believed that a thing could be put back the way it was found.
 
@@ -2412,9 +2668,7 @@ Elias nodded. Once. The way a man nods when he has run out of arguments and stil
 
 Maya picked up her phone. Her own number was on the screen. Calling.
 
-*[Illustration: Three strikes. A pause. Three more.]*
-
-## Chapter 12 — Don't Trust the Sister
+## Chapter 43 — Don't Trust the Sister
 
 She answered, because by then answering had stopped being a decision and started being a habit, and because some part of her — the negotiator, the voice, the woman who had spent eight years talking people down from ledges — needed to hear what was on the other end before she decided anything at all.
 
@@ -2479,3 +2733,5 @@ On the third ring, a woman said, very clearly, as if she had been holding the ph
 **End of Part One.**
 
 *To be continued in Part Two.*
+
+*[Illustration: Three strikes. A pause. Three more.]*
